@@ -9,7 +9,7 @@ smf.push(trk);
 trk = trk.smfSeqName('All GM1 Sounds')
   .smfCopyright('https://jazz-soft.net')
   .smfText('Playing all General MIDI 1 sounds.\n')
-  .ch(0);
+  .sxGM(1).ch(0);
 
 for (var n = 0; n < 128; n++) {
   trk = trk.smfText((n < 10 ? '00' : n < 100 ? '0' : '') + n + ' ' + JZZ.MIDI.groupName(n) + ': ' + JZZ.MIDI.programName(n))
